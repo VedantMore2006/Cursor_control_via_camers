@@ -1,0 +1,953 @@
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+W0000 00:00:1762055714.079877  105247 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1762055714.113896  105247 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+QFactoryLoader::QFactoryLoader() checking directory path "/usr/lib/qt/plugins" ...
+QFactoryLoader::QFactoryLoader() checking directory path "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin" ...
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/2to3"
+QElfParser: '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/2to3-3.12' is not an ELF object
+"'/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/2to3-3.12' is not an ELF object" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/2to3-3.12"
+QElfParser: '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/2to3-3.12' is not an ELF object
+"'/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/2to3-3.12' is not an ELF object" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/androiddeployqt6"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/lib/qt6/bin/androiddeployqt'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/aserver"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/aserver'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/assistant6"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/lib/qt6/bin/assistant'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/bunzip2"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/bunzip2'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/bzcat"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/bzcat'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/bzcmp"
+QElfParser: '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/bzdiff' is not an ELF object
+"'/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/bzdiff' is not an ELF object" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/bzdiff"
+QElfParser: '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/bzdiff' is not an ELF object
+"'/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/bzdiff' is not an ELF object" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/bzegrep"
+QElfParser: '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/bzgrep' is not an ELF object
+"'/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/bzgrep' is not an ELF object" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/bzfgrep"
+QElfParser: '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/bzgrep' is not an ELF object
+"'/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/bzgrep' is not an ELF object" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/bzgrep"
+QElfParser: '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/bzgrep' is not an ELF object
+"'/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/bzgrep' is not an ELF object" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/bzip2"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/bzip2'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/bzip2recover"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/bzip2recover'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/bzless"
+QElfParser: '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/bzmore' is not an ELF object
+"'/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/bzmore' is not an ELF object" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/bzmore"
+QElfParser: '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/bzmore' is not an ELF object
+"'/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/bzmore' is not an ELF object" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/c_rehash"
+QElfParser: '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/c_rehash' is not an ELF object
+"'/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/c_rehash' is not an ELF object" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/cairo-trace"
+QElfParser: '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/cairo-trace' is not an ELF object
+"'/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/cairo-trace' is not an ELF object" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/captoinfo"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/tic'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/certutil"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/certutil'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/cjpeg"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/cjpeg'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/clear"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/clear'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/clear_comtypes_cache"
+QElfParser: '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/clear_comtypes_cache' is not an ELF object
+"'/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/clear_comtypes_cache' is not an ELF object" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/compile_et"
+QElfParser: '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/compile_et' is not an ELF object
+"'/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/compile_et' is not an ELF object" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/cups-config"
+QElfParser: '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/cups-config' is not an ELF object
+"'/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/cups-config' is not an ELF object" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/dbus-cleanup-sockets"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/dbus-cleanup-sockets'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/dbus-daemon"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/dbus-daemon'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/dbus-launch"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/dbus-launch'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/dbus-monitor"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/dbus-monitor'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/dbus-run-session"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/dbus-run-session'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/dbus-send"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/dbus-send'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/dbus-test-tool"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/dbus-test-tool'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/dbus-update-activation-environment"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/dbus-update-activation-environment'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/dbus-uuidgen"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/dbus-uuidgen'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/derb"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/derb'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/designer6"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/lib/qt6/bin/designer'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/djpeg"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/djpeg'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/f2py"
+QElfParser: '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/f2py' is not an ELF object
+"'/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/f2py' is not an ELF object" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/fax2ps"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/fax2ps'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/fax2tiff"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/fax2tiff'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/fc-cache"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/fc-cache'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/fc-cat"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/fc-cat'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/fc-conflist"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/fc-conflist'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/fc-list"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/fc-list'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/fc-match"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/fc-match'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/fc-pattern"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/fc-pattern'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/fc-query"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/fc-query'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/fc-scan"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/fc-scan'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/fc-validate"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/fc-validate'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/fonttools"
+QElfParser: '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/fonttools' is not an ELF object
+"'/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/fonttools' is not an ELF object" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/freetype-config"
+QElfParser: '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/freetype-config' is not an ELF object
+"'/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/freetype-config' is not an ELF object" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/genbrk"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/genbrk'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/gencfu"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/gencfu'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/gencnval"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/gencnval'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/gendict"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/gendict'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/genrb"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/genrb'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/gi-compile-repository"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/gi-compile-repository'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/gi-decompile-typelib"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/gi-decompile-typelib'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/gi-inspect-typelib"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/gi-inspect-typelib'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/hb-info"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/hb-info'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/hb-ot-shape-closure"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/hb-ot-shape-closure'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/hb-shape"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/hb-shape'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/hb-subset"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/hb-subset'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/hb-view"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/hb-view'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/iconv"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/iconv'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/icu-config"
+QElfParser: '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/icu-config' is not an ELF object
+"'/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/icu-config' is not an ELF object" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/icuexportdata"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/icuexportdata'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/icuinfo"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/icuinfo'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/idle3"
+QElfParser: '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/idle3.12' is not an ELF object
+"'/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/idle3.12' is not an ELF object" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/idle3.12"
+QElfParser: '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/idle3.12' is not an ELF object
+"'/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/idle3.12' is not an ELF object" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/infocmp"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/infocmp'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/infotocap"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/tic'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/ippeveprinter"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/ippeveprinter'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/ipptool"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/ipptool'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/jpegtran"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/jpegtran'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/jpgicc"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/jpgicc'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/krb5-config"
+QElfParser: '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/krb5-config' is not an ELF object
+"'/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/krb5-config' is not an ELF object" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/ldapadd"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/ldapmodify'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/ldapcompare"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/ldapcompare'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/ldapdelete"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/ldapdelete'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/ldapexop"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/ldapexop'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/ldapmodify"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/ldapmodify'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/ldapmodrdn"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/ldapmodrdn'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/ldappasswd"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/ldappasswd'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/ldapsearch"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/ldapsearch'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/ldapurl"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/ldapurl'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/ldapvc"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/ldapvc'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/ldapwhoami"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/ldapwhoami'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/libdeflate-gunzip"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/libdeflate-gunzip'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/libdeflate-gzip"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/libdeflate-gzip'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/libpng-config"
+QElfParser: '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/libpng16-config' is not an ELF object
+"'/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/libpng16-config' is not an ELF object" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/libpng16-config"
+QElfParser: '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/libpng16-config' is not an ELF object
+"'/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/libpng16-config' is not an ELF object" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/linguist6"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/lib/qt6/bin/linguist'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/linkicc"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/linkicc'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/lz4"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/lz4'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/lz4c"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/lz4'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/lz4cat"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/lz4'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/lzcat"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/xz'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/lzcmp"
+QElfParser: '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/xzdiff' is not an ELF object
+"'/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/xzdiff' is not an ELF object" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/lzdiff"
+QElfParser: '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/xzdiff' is not an ELF object
+"'/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/xzdiff' is not an ELF object" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/lzegrep"
+QElfParser: '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/xzgrep' is not an ELF object
+"'/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/xzgrep' is not an ELF object" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/lzfgrep"
+QElfParser: '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/xzgrep' is not an ELF object
+"'/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/xzgrep' is not an ELF object" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/lzgrep"
+QElfParser: '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/xzgrep' is not an ELF object
+"'/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/xzgrep' is not an ELF object" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/lzless"
+QElfParser: '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/xzless' is not an ELF object
+"'/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/xzless' is not an ELF object" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/lzma"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/xz'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/lzmadec"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/lzmadec'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/lzmainfo"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/lzmainfo'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/lzmore"
+QElfParser: '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/xzmore' is not an ELF object
+"'/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/xzmore' is not an ELF object" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/makeconv"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/makeconv'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/mdb_copy"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/mdb_copy'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/mdb_dump"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/mdb_dump'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/mdb_load"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/mdb_load'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/mdb_stat"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/mdb_stat'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/ncursesw6-config"
+QElfParser: '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/ncursesw6-config' is not an ELF object
+"'/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/ncursesw6-config' is not an ELF object" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/nspr-config"
+QElfParser: '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/nspr-config' is not an ELF object
+"'/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/nspr-config' is not an ELF object" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/nss-config"
+QElfParser: '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/nss-config' is not an ELF object
+"'/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/nss-config' is not an ELF object" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/numpy-config"
+QElfParser: '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/numpy-config' is not an ELF object
+"'/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/numpy-config' is not an ELF object" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/openssl"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/openssl'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/opj_compress"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/opj_compress'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/opj_decompress"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/opj_decompress'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/opj_dump"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/opj_dump'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/pal2rgb"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/pal2rgb'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/pcre2-config"
+QElfParser: '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/pcre2-config' is not an ELF object
+"'/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/pcre2-config' is not an ELF object" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/pcre2grep"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/pcre2grep'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/pcre2test"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/pcre2test'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/pg_config"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/pg_config'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/pip"
+QElfParser: '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/pip' is not an ELF object
+"'/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/pip' is not an ELF object" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/pip3"
+QElfParser: '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/pip3' is not an ELF object
+"'/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/pip3' is not an ELF object" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/pixeltool6"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/lib/qt6/bin/pixeltool'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/pk12util"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/pk12util'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/pkgdata"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/pkgdata'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/png-fix-itxt"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/png-fix-itxt'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/pngfix"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/pngfix'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/ppm2tiff"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/ppm2tiff'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/psicc"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/psicc'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/pydoc"
+QElfParser: '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/pydoc3.12' is not an ELF object
+"'/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/pydoc3.12' is not an ELF object" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/pydoc3"
+QElfParser: '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/pydoc3.12' is not an ELF object
+"'/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/pydoc3.12' is not an ELF object" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/pydoc3.12"
+QElfParser: '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/pydoc3.12' is not an ELF object
+"'/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/pydoc3.12' is not an ELF object" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/pyftmerge"
+QElfParser: '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/pyftmerge' is not an ELF object
+"'/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/pyftmerge' is not an ELF object" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/pyftsubset"
+QElfParser: '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/pyftsubset' is not an ELF object
+"'/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/pyftsubset' is not an ELF object" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/python"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/python3.12'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/python3"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/python3.12'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/python3-config"
+QElfParser: '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/python3.12-config' is not an ELF object
+"'/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/python3.12-config' is not an ELF object" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/python3.1"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/python3.12'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/python3.12"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/python3.12'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/python3.12-config"
+QElfParser: '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/python3.12-config' is not an ELF object
+"'/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/python3.12-config' is not an ELF object" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/qdbus6"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/lib/qt6/bin/qdbus'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/qdbusviewer6"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/lib/qt6/bin/qdbusviewer'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/qdistancefieldgenerator6"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/lib/qt6/bin/qdistancefieldgenerator'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/qmake6"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/lib/qt6/bin/qmake'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/qml6"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/lib/qt6/bin/qml'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/qmleasing6"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/lib/qt6/bin/qmleasing'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/qmlpreview6"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/lib/qt6/bin/qmlpreview'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/qmlscene6"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/lib/qt6/bin/qmlscene'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/qt6.conf"
+QElfParser: '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/qt6.conf' is not an ELF object
+"'/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/qt6.conf' is not an ELF object" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/qtdiag6"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/lib/qt6/bin/qtdiag'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/qtplugininfo6"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/lib/qt6/bin/qtplugininfo'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/raw2tiff"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/raw2tiff'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/rdjpgcom"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/rdjpgcom'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/reset"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/tset'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/spirv-as"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/spirv-as'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/spirv-cfg"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/spirv-cfg'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/spirv-dis"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/spirv-dis'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/spirv-lesspipe.sh"
+QElfParser: '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/spirv-lesspipe.sh' is not an ELF object
+"'/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/spirv-lesspipe.sh' is not an ELF object" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/spirv-link"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/spirv-link'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/spirv-lint"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/spirv-lint'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/spirv-objdump"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/spirv-objdump'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/spirv-opt"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/spirv-opt'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/spirv-reduce"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/spirv-reduce'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/spirv-val"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/spirv-val'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/sqlite3"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/sqlite3'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/sqlite3_analyzer"
+QElfParser: '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/sqlite3_analyzer' is not an ELF object
+"'/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/sqlite3_analyzer' is not an ELF object" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/tabs"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/tabs'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/tclsh"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/tclsh8.6'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/tclsh8.6"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/tclsh8.6'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/tic"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/tic'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/tiff2bw"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/tiff2bw'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/tiff2pdf"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/tiff2pdf'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/tiff2ps"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/tiff2ps'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/tiff2rgba"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/tiff2rgba'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/tiffcmp"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/tiffcmp'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/tiffcp"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/tiffcp'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/tiffcrop"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/tiffcrop'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/tiffdither"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/tiffdither'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/tiffdump"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/tiffdump'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/tiffinfo"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/tiffinfo'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/tiffmedian"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/tiffmedian'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/tiffset"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/tiffset'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/tiffsplit"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/tiffsplit'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/tificc"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/tificc'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/toe"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/toe'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/tput"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/tput'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/transicc"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/transicc'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/tset"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/tset'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/ttx"
+QElfParser: '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/ttx' is not an ELF object
+"'/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/ttx' is not an ELF object" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/unlz4"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/lz4'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/unlzma"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/xz'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/unxz"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/xz'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/unzstd"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/zstd'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/vpxdec"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/vpxdec'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/vpxenc"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/vpxenc'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/wayland-scanner"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/wayland-scanner'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/wheel"
+QElfParser: '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/wheel' is not an ELF object
+"'/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/wheel' is not an ELF object" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/wish"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/wish8.6'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/wish8.6"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/wish8.6'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/wrjpgcom"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/wrjpgcom'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/x86_64-conda-linux-gnu-ld"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/x86_64-conda-linux-gnu-ld'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/xkbcli"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/xkbcli'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/xml2-config"
+QElfParser: '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/xml2-config' is not an ELF object
+"'/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/xml2-config' is not an ELF object" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/xml2-config.bak"
+QElfParser: '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/xml2-config.bak' is not an ELF object
+"'/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/xml2-config.bak' is not an ELF object" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/xmlcatalog"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/xmlcatalog'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/xmllint"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/xmllint'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/xmlwf"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/xmlwf'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/xslt-config"
+QElfParser: '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/xslt-config' is not an ELF object
+"'/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/xslt-config' is not an ELF object" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/xsltproc"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/xsltproc'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/xz"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/xz'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/xzcat"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/xz'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/xzcmp"
+QElfParser: '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/xzdiff' is not an ELF object
+"'/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/xzdiff' is not an ELF object" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/xzdec"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/xzdec'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/xzdiff"
+QElfParser: '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/xzdiff' is not an ELF object
+"'/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/xzdiff' is not an ELF object" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/xzegrep"
+QElfParser: '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/xzgrep' is not an ELF object
+"'/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/xzgrep' is not an ELF object" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/xzfgrep"
+QElfParser: '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/xzgrep' is not an ELF object
+"'/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/xzgrep' is not an ELF object" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/xzgrep"
+QElfParser: '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/xzgrep' is not an ELF object
+"'/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/xzgrep' is not an ELF object" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/xzless"
+QElfParser: '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/xzless' is not an ELF object
+"'/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/xzless' is not an ELF object" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/xzmore"
+QElfParser: '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/xzmore' is not an ELF object
+"'/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/xzmore' is not an ELF object" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/zstd"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/zstd'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/zstdcat"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/zstd'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/zstdgrep"
+QElfParser: '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/zstdgrep' is not an ELF object
+"'/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/zstdgrep' is not an ELF object" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/zstdless"
+QElfParser: '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/zstdless' is not an ELF object
+"'/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/zstdless' is not an ELF object" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() looking at "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/zstdmt"
+"Failed to extract plugin meta data from '/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/zstd'" 
+         not a plugin
+QFactoryLoader::QFactoryLoader() checking directory path "/usr/lib/qt/plugins/platforms" ...
+QFactoryLoader::QFactoryLoader() looking at "/usr/lib/qt/plugins/platforms/libqeglfs.so"
+Found metadata in lib /usr/lib/qt/plugins/platforms/libqeglfs.so, metadata=
+{
+    "IID": "org.qt-project.Qt.QPA.QPlatformIntegrationFactoryInterface.5.3",
+    "MetaData": {
+        "Keys": [
+            "eglfs"
+        ]
+    },
+    "archreq": 0,
+    "className": "QEglFSIntegrationPlugin",
+    "debug": false,
+    "version": 331520
+}
+
+
+Got keys from plugin meta data ("eglfs")
+QFactoryLoader::QFactoryLoader() looking at "/usr/lib/qt/plugins/platforms/libqlinuxfb.so"
+Found metadata in lib /usr/lib/qt/plugins/platforms/libqlinuxfb.so, metadata=
+{
+    "IID": "org.qt-project.Qt.QPA.QPlatformIntegrationFactoryInterface.5.3",
+    "MetaData": {
+        "Keys": [
+            "linuxfb"
+        ]
+    },
+    "archreq": 0,
+    "className": "QLinuxFbIntegrationPlugin",
+    "debug": false,
+    "version": 331520
+}
+
+
+Got keys from plugin meta data ("linuxfb")
+QFactoryLoader::QFactoryLoader() looking at "/usr/lib/qt/plugins/platforms/libqminimal.so"
+Found metadata in lib /usr/lib/qt/plugins/platforms/libqminimal.so, metadata=
+{
+    "IID": "org.qt-project.Qt.QPA.QPlatformIntegrationFactoryInterface.5.3",
+    "MetaData": {
+        "Keys": [
+            "minimal"
+        ]
+    },
+    "archreq": 0,
+    "className": "QMinimalIntegrationPlugin",
+    "debug": false,
+    "version": 331520
+}
+
+
+Got keys from plugin meta data ("minimal")
+QFactoryLoader::QFactoryLoader() looking at "/usr/lib/qt/plugins/platforms/libqminimalegl.so"
+Found metadata in lib /usr/lib/qt/plugins/platforms/libqminimalegl.so, metadata=
+{
+    "IID": "org.qt-project.Qt.QPA.QPlatformIntegrationFactoryInterface.5.3",
+    "MetaData": {
+        "Keys": [
+            "minimalegl"
+        ]
+    },
+    "archreq": 0,
+    "className": "QMinimalEglIntegrationPlugin",
+    "debug": false,
+    "version": 331520
+}
+
+
+Got keys from plugin meta data ("minimalegl")
+QFactoryLoader::QFactoryLoader() looking at "/usr/lib/qt/plugins/platforms/libqoffscreen.so"
+Found metadata in lib /usr/lib/qt/plugins/platforms/libqoffscreen.so, metadata=
+{
+    "IID": "org.qt-project.Qt.QPA.QPlatformIntegrationFactoryInterface.5.3",
+    "MetaData": {
+        "Keys": [
+            "offscreen"
+        ]
+    },
+    "archreq": 0,
+    "className": "QOffscreenIntegrationPlugin",
+    "debug": false,
+    "version": 331520
+}
+
+
+Got keys from plugin meta data ("offscreen")
+QFactoryLoader::QFactoryLoader() looking at "/usr/lib/qt/plugins/platforms/libqvnc.so"
+Found metadata in lib /usr/lib/qt/plugins/platforms/libqvnc.so, metadata=
+{
+    "IID": "org.qt-project.Qt.QPA.QPlatformIntegrationFactoryInterface.5.3",
+    "MetaData": {
+        "Keys": [
+            "vnc"
+        ]
+    },
+    "archreq": 0,
+    "className": "QVncIntegrationPlugin",
+    "debug": false,
+    "version": 331520
+}
+
+
+Got keys from plugin meta data ("vnc")
+QFactoryLoader::QFactoryLoader() looking at "/usr/lib/qt/plugins/platforms/libqwayland-egl.so"
+Found metadata in lib /usr/lib/qt/plugins/platforms/libqwayland-egl.so, metadata=
+{
+    "IID": "org.qt-project.Qt.QPA.QPlatformIntegrationFactoryInterface.5.3",
+    "MetaData": {
+        "Keys": [
+            "wayland-egl"
+        ]
+    },
+    "archreq": 0,
+    "className": "QWaylandEglPlatformIntegrationPlugin",
+    "debug": false,
+    "version": 331520
+}
+
+
+Got keys from plugin meta data ("wayland-egl")
+QFactoryLoader::QFactoryLoader() looking at "/usr/lib/qt/plugins/platforms/libqwayland-generic.so"
+Found metadata in lib /usr/lib/qt/plugins/platforms/libqwayland-generic.so, metadata=
+{
+    "IID": "org.qt-project.Qt.QPA.QPlatformIntegrationFactoryInterface.5.3",
+    "MetaData": {
+        "Keys": [
+            "wayland"
+        ]
+    },
+    "archreq": 0,
+    "className": "QWaylandIntegrationPlugin",
+    "debug": false,
+    "version": 331520
+}
+
+
+Got keys from plugin meta data ("wayland")
+QFactoryLoader::QFactoryLoader() looking at "/usr/lib/qt/plugins/platforms/libqwayland-xcomposite-egl.so"
+Found metadata in lib /usr/lib/qt/plugins/platforms/libqwayland-xcomposite-egl.so, metadata=
+{
+    "IID": "org.qt-project.Qt.QPA.QPlatformIntegrationFactoryInterface.5.3",
+    "MetaData": {
+        "Keys": [
+            "wayland-xcomposite-egl"
+        ]
+    },
+    "archreq": 0,
+    "className": "QWaylandXCompositeEglPlatformIntegrationPlugin",
+    "debug": false,
+    "version": 331520
+}
+
+
+Got keys from plugin meta data ("wayland-xcomposite-egl")
+QFactoryLoader::QFactoryLoader() looking at "/usr/lib/qt/plugins/platforms/libqwayland-xcomposite-glx.so"
+Found metadata in lib /usr/lib/qt/plugins/platforms/libqwayland-xcomposite-glx.so, metadata=
+{
+    "IID": "org.qt-project.Qt.QPA.QPlatformIntegrationFactoryInterface.5.3",
+    "MetaData": {
+        "Keys": [
+            "wayland-xcomposite-glx"
+        ]
+    },
+    "archreq": 0,
+    "className": "QWaylandXCompositeGlxPlatformIntegrationPlugin",
+    "debug": false,
+    "version": 331520
+}
+
+
+Got keys from plugin meta data ("wayland-xcomposite-glx")
+QFactoryLoader::QFactoryLoader() looking at "/usr/lib/qt/plugins/platforms/libqxcb.so"
+Found metadata in lib /usr/lib/qt/plugins/platforms/libqxcb.so, metadata=
+{
+    "IID": "org.qt-project.Qt.QPA.QPlatformIntegrationFactoryInterface.5.3",
+    "MetaData": {
+        "Keys": [
+            "xcb"
+        ]
+    },
+    "archreq": 0,
+    "className": "QXcbIntegrationPlugin",
+    "debug": false,
+    "version": 331520
+}
+
+
+Got keys from plugin meta data ("xcb")
+QFactoryLoader::QFactoryLoader() checking directory path "/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/platforms" ...
+Cannot load library /usr/lib/qt/plugins/platforms/libqwayland-generic.so: (/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/../lib/libstdc++.so.6: version `GLIBCXX_3.4.30' not found (required by /usr/lib/libQt5WaylandClient.so.5))
+QLibraryPrivate::loadPlugin failed on "/usr/lib/qt/plugins/platforms/libqwayland-generic.so" : "Cannot load library /usr/lib/qt/plugins/platforms/libqwayland-generic.so: (/home/vedant/anaconda3/envs/mediapipe_env_handgesture/bin/../lib/libstdc++.so.6: version `GLIBCXX_3.4.30' not found (required by /usr/lib/libQt5WaylandClient.so.5))"
+qt.qpa.plugin: Could not load the Qt platform plugin "wayland" in "/usr/lib/qt/plugins" even though it was found.
+This application failed to start because no Qt platform plugin could be initialized. Reinstalling the application may fix this problem.
+
+Available platform plugins are: eglfs, linuxfb, minimal, minimalegl, offscreen, vnc, wayland-egl, wayland, wayland-xcomposite-egl, wayland-xcomposite-glx, xcb.
+
